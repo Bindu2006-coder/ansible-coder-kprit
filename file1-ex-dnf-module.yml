@@ -1,5 +1,5 @@
 ---
-- name: sample playbook
+- name: "sample playbook"
   hosts: all
   become: yes
   tasks:
